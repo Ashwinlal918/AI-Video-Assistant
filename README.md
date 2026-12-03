@@ -39,3 +39,6 @@ An end-to-end Retrieval-Augmented Generation (RAG) web application that turns an
 ```bash
 git clone [https://github.com/](https://github.com/)<Ashwinlal918>/<AI-Video-Assistant>.git
 cd <AI-Video-Assistant>
+### 2. Install dependencies
+```bash
+pip install -r requirements.txt
